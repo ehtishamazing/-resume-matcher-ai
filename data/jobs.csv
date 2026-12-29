@@ -1,0 +1,61 @@
+job_id,title,company,city,min_experience,required_skills,posted_date
+J001,Full Stack Developer,HealthAI,Faisalabad,4,Py;Communication;Data Analysis,2026-06-26
+J002,Data Analyst,LogiTrack,Rawalpindi,3,NLP;FastAPI;machine-learning,2026-06-25
+J003,ML Intern,HealthAI,Rawalpindi,5,react.js;NLP;fastapi,2026-01-27
+J004,Data Analyst,HealthAI,Lahore,0,spreadsheet;python3;sql;FastAPI;React;docker,2026-02-23
+J005,BI Analyst,RetailIQ,Karachi,0,react.js;EDA;sql,2026-02-08
+J006,Data Analyst,DataWorks,Multan,5,fastapi;ReactJS;MS Excel,2026-04-29
+J007,ML Intern,DataWorks,Karachi,0,Git;React;SQL;JavaScript;EDA,2026-06-15
+J008,Backend Developer,RetailIQ,Islamabad,3,SQL;data analytics;git;python3;docker,2026-04-09
+J009,BI Analyst,LogiTrack,Multan,1,Docker;comms;MySQL,2026-05-04
+J010,BI Analyst,CloudNine,Faisalabad,3,Python;comms;docker;Machine Learning;NLP,2026-03-08
+J011,Data Scientist,TechNova,Multan,5,react.js;GitHub;NLP;python3,2026-06-19
+J012,Frontend Developer,EduSpark,Islamabad,5,Docker;natural language processing;python3;Communication;React;git,2026-03-24
+J013,Frontend Developer,RetailIQ,Islamabad,0,NLP;React;JS;python3,2026-05-27
+J014,BI Analyst,DataWorks,Rawalpindi,3,data analytics;Machine Learning;communication skills;MySQL;JavaScript,2026-01-24
+J015,AI Engineer,FinEdge,Multan,5,GitHub;MySQL;communication skills;MS Excel;machine-learning;docker,2026-04-26
+J016,Data Analyst,DataWorks,Multan,1,GitHub;MySQL;fastapi,2026-06-29
+J017,Data Analyst,TechNova,Karachi,3,MySQL;JavaScript;Data Analysis;FastAPI,2026-04-11
+J018,Frontend Developer,EduSpark,Karachi,5,data analytics;javascript;communication skills;MySQL;Machine Learning,2026-05-08
+J019,ML Intern,TechNova,Faisalabad,3,natural language processing;docker;Py;ReactJS;sql;communication skills,2026-06-27
+J020,Frontend Developer,HealthAI,Rawalpindi,2,machine-learning;docker;react.js;javascript;FastAPI,2026-02-21
+J021,Frontend Developer,HealthAI,Multan,2,MySQL;react.js;docker;NLP,2026-04-01
+J022,BI Analyst,LogiTrack,Multan,5,JS;Communication;NLP;EDA;React,2026-02-21
+J023,AI Engineer,CloudNine,Islamabad,5,docker;comms;FastAPI;spreadsheet;react.js,2026-05-24
+J024,Frontend Developer,LogiTrack,Karachi,4,sql;react.js;comms;javascript;NLP,2026-01-04
+J025,AI Engineer,FinEdge,Faisalabad,3,react.js;MySQL;Git;NLP,2026-03-17
+J026,BI Analyst,CloudNine,Multan,0,Docker;natural language processing;data analytics;javascript,2026-03-09
+J027,Backend Developer,CloudNine,Faisalabad,2,Git;Machine Learning;docker,2026-06-02
+J028,ML Intern,HealthAI,Rawalpindi,4,EDA;Git;NLP;MS Excel;docker,2026-01-24
+J029,Data Scientist,FinEdge,Karachi,5,GitHub;MySQL;FastAPI;Excel;machine-learning,2026-03-30
+J030,BI Analyst,FinEdge,Multan,4,Communication;ReactJS;git;javascript,2026-03-14
+J031,ML Intern,RetailIQ,Faisalabad,4,Machine Learning;Communication;FastAPI;spreadsheet;GitHub;Python,2026-06-10
+J032,Data Analyst,FinEdge,Multan,5,react.js;javascript;EDA;MS Excel,2026-06-15
+J033,Data Analyst,CloudNine,Lahore,3,comms;EDA;React;MySQL;Docker,2026-03-08
+J034,Full Stack Developer,LogiTrack,Rawalpindi,5,JavaScript;GitHub;communication skills;MySQL;Data Analysis;FastAPI,2026-06-29
+J035,Data Analyst,RetailIQ,Faisalabad,0,ReactJS;fastapi;python3;EDA;SQL,2026-05-02
+J036,Backend Developer,FinEdge,Karachi,5,NLP;FastAPI;Docker;React;GitHub;communication skills,2026-04-11
+J037,Data Analyst,HealthAI,Karachi,5,Excel;JavaScript;natural language processing;Docker;Python,2026-02-16
+J038,ML Intern,EduSpark,Multan,4,fastapi;React;Data Analysis,2026-05-29
+J039,BI Analyst,RetailIQ,Islamabad,1,Data Analysis;fastapi;python3;sql,2026-03-26
+J040,AI Engineer,CloudNine,Faisalabad,4,Git;JavaScript;docker;comms;sql,2026-02-04
+J041,Data Scientist,EduSpark,Rawalpindi,3,FastAPI;ML;NLP;EDA;Docker,2026-03-09
+J042,Data Analyst,DataWorks,Lahore,4,Py;SQL;JavaScript,2026-05-22
+J043,AI Engineer,EduSpark,Multan,1,JS;spreadsheet;Py;FastAPI;docker,2026-04-04
+J044,ML Intern,FinEdge,Faisalabad,5,NLP;Docker;machine-learning;react.js,2026-05-04
+J045,Data Scientist,TechNova,Karachi,3,Data Analysis;FastAPI;GitHub;MS Excel,2026-04-10
+J046,BI Analyst,EduSpark,Lahore,0,data analytics;natural language processing;fastapi;Py;Docker,2026-05-13
+J047,AI Engineer,LogiTrack,Karachi,4,Git;sql;Machine Learning;Python;Communication;fastapi,2026-02-24
+J048,Backend Developer,CloudNine,Karachi,2,ReactJS;spreadsheet;JavaScript,2026-05-04
+J049,BI Analyst,EduSpark,Karachi,4,React;JavaScript;communication skills;spreadsheet,2026-02-11
+J050,Backend Developer,TechNova,Faisalabad,1,docker;FastAPI;MySQL,2026-06-19
+J051,AI Engineer,DataWorks,Karachi,3,machine-learning;Docker;spreadsheet;javascript;react.js;natural language processing,2026-02-12
+J052,Data Scientist,EduSpark,Faisalabad,4,Excel;JavaScript;React,2026-02-21
+J053,Full Stack Developer,CloudNine,Faisalabad,0,machine-learning;Py;React;Communication,2026-05-04
+J054,Backend Developer,TechNova,Multan,5,natural language processing;JS;git;communication skills;react.js;EDA,2026-05-28
+J055,Data Analyst,LogiTrack,Karachi,2,Excel;Data Analysis;FastAPI;NLP;javascript;Docker,2026-04-07
+J056,Frontend Developer,RetailIQ,Rawalpindi,2,docker;JS;Py,2026-04-19
+J057,Data Scientist,HealthAI,Multan,3,JavaScript;natural language processing;react.js;machine-learning,2026-05-04
+J058,AI Engineer,HealthAI,Faisalabad,2,MySQL;Docker;Data Analysis;Excel;machine-learning;JS,2026-03-28
+J059,ML Intern,CloudNine,Rawalpindi,5,EDA;docker;Machine Learning,2026-01-17
+J060,AI Engineer,FinEdge,Islamabad,0,MySQL;javascript;react.js,2026-03-15

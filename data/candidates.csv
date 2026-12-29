@@ -1,0 +1,301 @@
+candidate_id,name,city,years_experience,skills
+C0001,Sara Khan,Multan,4,Excel;docker;Data Analysis;NLP
+C0002,Sara Malik,Karachi,8,communication skills;natural language processing;Excel;React;javascript;data analytics;python3
+C0003,Bilal Ali,Karachi,5,data analytics;JS;MySQL
+C0004,Bilal Khan,Multan,7,EDA;JS;MySQL;NLP;FastAPI;React;GitHub
+C0005,Fatima Shah,Lahore,3,javascript;fastapi;Machine Learning
+C0006,Ayesha Iqbal,Karachi,10,SQL;ReactJS;data analytics;docker;spreadsheet
+C0007,Hassan Malik,Multan,5,MS Excel;comms;Git
+C0008,Fatima Tariq,Multan,5,React;ML;JavaScript;SQL
+C0009,Hassan Aslam,Islamabad,9,python3;JavaScript;Git;Excel;Docker;FastAPI
+C0010,Usman Tariq,Lahore,6,Py;Machine Learning;natural language processing;fastapi;Communication;git
+C0011,Usman Ali,Rawalpindi,0,NLP;Docker;sql;Data Analysis;FastAPI
+C0012,Maryam Iqbal,Rawalpindi,0,Git;FastAPI;spreadsheet
+C0013,Sara Ahmed,Multan,7,natural language processing;Docker;ReactJS
+C0014,Hassan Tariq,Rawalpindi,3,sql;Excel;FastAPI;JavaScript;Git;ReactJS;Python
+C0015,Maryam Aslam,Karachi,9,Communication;Data Analysis;sql;Excel
+C0016,Hassan Malik,Islamabad,10,MS Excel;natural language processing;Docker;Machine Learning;SQL;javascript
+C0017,Usman Iqbal,Rawalpindi,6,sql;Communication;Data Analysis;React;JavaScript;GitHub
+C0018,Zainab Ali,Rawalpindi,2,Machine Learning;spreadsheet;EDA;SQL;Python
+C0019,Fatima Ali,Rawalpindi,7,MS Excel;JS;comms;docker;ReactJS;Py
+C0020,Hassan Noor,Karachi,3,spreadsheet;comms;Python;NLP;react.js
+C0021,Zainab Aslam,Faisalabad,2,NLP;EDA;Docker
+C0022,Fatima Raza,Lahore,9,python3;MySQL;communication skills;EDA
+C0023,Hassan Iqbal,Islamabad,3,MS Excel;fastapi;JavaScript;Docker;ReactJS
+C0024,Maryam Tariq,Lahore,1,MS Excel;natural language processing;FastAPI;docker;GitHub;communication skills;data analytics
+C0025,Maryam Aslam,Lahore,10,FastAPI;ReactJS;data analytics;Docker;MySQL;comms;JavaScript
+C0026,Bilal Aslam,Rawalpindi,4,data analytics;React;JavaScript
+C0027,Ayesha Ali,Multan,4,MySQL;Machine Learning;NLP;JavaScript
+C0028,Ahmed Aslam,Lahore,5,NLP;docker;JavaScript;react.js;Communication;MySQL;Python
+C0029,Ayesha Aslam,Rawalpindi,9,Excel;Docker;react.js;JS
+C0030,Usman Malik,Islamabad,2,JavaScript;Communication;ML
+C0031,Ayesha Shah,Karachi,3,ReactJS;MS Excel;JavaScript
+C0032,Bilal Iqbal,Multan,8,React;natural language processing;Git;Communication;EDA;docker
+C0033,Ayesha Iqbal,Rawalpindi,9,data analytics;JavaScript;Py;spreadsheet;FastAPI;comms;git
+C0034,Sara Iqbal,Faisalabad,5,sql;fastapi;natural language processing
+C0035,Usman Shah,Faisalabad,2,javascript;react.js;sql;docker
+C0036,Hassan Khan,Islamabad,4,JS;python3;ReactJS;GitHub
+C0037,Fatima Aslam,Rawalpindi,2,fastapi;NLP;Python
+C0038,Bilal Malik,Karachi,2,communication skills;Excel;ML
+C0039,Usman Tariq,Karachi,6,JS;Excel;Docker;communication skills;EDA;sql
+C0040,Ali Aslam,Karachi,1,docker;machine-learning;natural language processing;Py;git;JavaScript
+C0041,Zainab Noor,Islamabad,3,NLP;machine-learning;MS Excel;FastAPI;ReactJS
+C0042,Ayesha Iqbal,Faisalabad,1,Docker;Excel;JS;sql
+C0043,Ayesha Aslam,Rawalpindi,6,spreadsheet;javascript;React
+C0044,Maryam Raza,Rawalpindi,0,fastapi;JavaScript;ReactJS;natural language processing;MS Excel
+C0045,Ali Raza,Islamabad,10,MySQL;Docker;Machine Learning;react.js;comms;Excel
+C0046,Zainab Ali,Lahore,4,git;MS Excel;ML;sql;NLP;JS
+C0047,Ali Aslam,Lahore,5,React;Data Analysis;Communication;Py
+C0048,Ahmed Malik,Karachi,7,Py;MS Excel;ML
+C0049,Ahmed Tariq,Faisalabad,1,fastapi;EDA;Py;comms
+C0050,Usman Malik,Lahore,9,EDA;FastAPI;python3;MySQL
+C0051,Usman Iqbal,Lahore,8,comms;javascript;ML;EDA;React
+C0052,Usman Ali,Multan,8,Py;natural language processing;ML;SQL;JavaScript
+C0053,Bilal Noor,Karachi,7,Python;ReactJS;JavaScript;git;comms;MS Excel;docker
+C0054,Maryam Shah,Faisalabad,0,spreadsheet;data analytics;MySQL;javascript;ML;fastapi;React
+C0055,Sara Shah,Karachi,6,fastapi;react.js;Py;git
+C0056,Usman Aslam,Islamabad,5,FastAPI;sql;React;spreadsheet;EDA;GitHub
+C0057,Ahmed Malik,Karachi,7,SQL;python3;NLP;fastapi;Data Analysis
+C0058,Bilal Khan,Multan,8,fastapi;communication skills;React;natural language processing
+C0059,Sara Khan,Faisalabad,4,ML;SQL;Git;docker;comms;NLP
+C0060,Maryam Khan,Karachi,2,FastAPI;EDA;MS Excel;ReactJS;JS;sql;machine-learning
+C0061,Usman Shah,Faisalabad,9,Py;Data Analysis;MS Excel
+C0062,Sara Ali,Karachi,2,data analytics;docker;Communication;JavaScript;ML;GitHub;fastapi
+C0063,Zainab Ahmed,Multan,3,react.js;Python;spreadsheet;JavaScript;data analytics
+C0064,Ahmed Ahmed,Lahore,2,python3;MySQL;fastapi;machine-learning;data analytics
+C0065,Bilal Aslam,Faisalabad,7,data analytics;Python;Communication;JavaScript;GitHub;FastAPI
+C0066,Bilal Tariq,Lahore,2,natural language processing;react.js;ML;FastAPI;docker;sql
+C0067,Usman Iqbal,Islamabad,10,docker;git;javascript
+C0068,Usman Aslam,Lahore,7,Git;fastapi;MySQL
+C0069,Ali Aslam,Rawalpindi,6,spreadsheet;natural language processing;GitHub
+C0070,Zainab Khan,Karachi,4,Docker;FastAPI;ML;Py;Data Analysis;communication skills;git
+C0071,Sara Malik,Lahore,7,react.js;docker;machine-learning
+C0072,Bilal Raza,Rawalpindi,7,Machine Learning;NLP;Docker;JS
+C0073,Usman Iqbal,Faisalabad,4,fastapi;SQL;python3
+C0074,Hassan Noor,Islamabad,5,natural language processing;JavaScript;ML;Git;MS Excel;MySQL;data analytics
+C0075,Usman Raza,Multan,10,machine-learning;comms;Docker;natural language processing
+C0076,Sara Aslam,Rawalpindi,0,JS;ReactJS;docker;EDA
+C0077,Usman Ahmed,Islamabad,10,JavaScript;GitHub;machine-learning;natural language processing;Communication;FastAPI;python3
+C0078,Sara Ahmed,Rawalpindi,2,comms;sql;git;React;FastAPI
+C0079,Hassan Raza,Faisalabad,10,Docker;sql;EDA;JavaScript
+C0080,Fatima Noor,Multan,4,FastAPI;React;comms;ML;MySQL;git
+C0081,Usman Shah,Rawalpindi,4,JS;machine-learning;data analytics;spreadsheet
+C0082,Bilal Shah,Lahore,10,fastapi;Communication;Py;ReactJS;Machine Learning;javascript
+C0083,Fatima Tariq,Islamabad,10,ReactJS;Data Analysis;communication skills;fastapi
+C0084,Ahmed Ahmed,Islamabad,5,docker;Excel;sql;natural language processing;git;fastapi
+C0085,Sara Noor,Lahore,2,ReactJS;SQL;JS;NLP
+C0086,Bilal Aslam,Lahore,7,React;MySQL;FastAPI;JS;Git
+C0087,Maryam Aslam,Islamabad,9,react.js;data analytics;Machine Learning;FastAPI
+C0088,Ali Khan,Islamabad,7,Data Analysis;MS Excel;natural language processing
+C0089,Ayesha Aslam,Rawalpindi,9,javascript;ReactJS;data analytics;Machine Learning
+C0090,Ayesha Malik,Rawalpindi,7,GitHub;data analytics;SQL;natural language processing
+C0091,Bilal Malik,Lahore,7,React;Excel;python3
+C0092,Fatima Ali,Faisalabad,3,NLP;Excel;python3
+C0093,Ahmed Tariq,Lahore,4,Docker;NLP;FastAPI;SQL
+C0094,Ayesha Malik,Faisalabad,5,Docker;fastapi;communication skills
+C0095,Sara Ahmed,Rawalpindi,7,NLP;Py;EDA;machine-learning;MS Excel
+C0096,Zainab Khan,Lahore,7,JavaScript;ReactJS;EDA;Machine Learning;NLP;Communication
+C0097,Bilal Tariq,Multan,9,MySQL;git;JavaScript;NLP;FastAPI;MS Excel;ML
+C0098,Fatima Raza,Islamabad,7,JS;data analytics;Git;MySQL;python3;Machine Learning
+C0099,Sara Ahmed,Lahore,6,MySQL;Git;docker
+C0100,Sara Raza,Islamabad,10,MySQL;communication skills;FastAPI;Python;GitHub;ReactJS
+C0101,Fatima Ahmed,Islamabad,8,EDA;FastAPI;Py;spreadsheet;javascript
+C0102,Bilal Khan,Karachi,4,GitHub;MySQL;comms;Docker;NLP
+C0103,Ali Ahmed,Multan,8,JavaScript;sql;ML;GitHub
+C0104,Ayesha Tariq,Faisalabad,1,Docker;MySQL;Python
+C0105,Bilal Noor,Multan,6,Py;Machine Learning;JS;fastapi;Excel;sql
+C0106,Maryam Noor,Faisalabad,10,Communication;MS Excel;JavaScript;SQL;natural language processing
+C0107,Bilal Iqbal,Lahore,0,MySQL;JavaScript;docker;Python;ReactJS;FastAPI
+C0108,Usman Khan,Rawalpindi,1,python3;JavaScript;sql;React;natural language processing
+C0109,Ahmed Tariq,Rawalpindi,5,JS;EDA;MS Excel
+C0110,Hassan Ahmed,Rawalpindi,4,spreadsheet;GitHub;Docker;data analytics;natural language processing
+C0111,Ahmed Malik,Lahore,2,Excel;docker;python3;react.js;EDA
+C0112,Zainab Tariq,Multan,10,git;react.js;sql;docker;machine-learning;Communication;MS Excel
+C0113,Hassan Ahmed,Islamabad,7,Communication;MySQL;GitHub;fastapi;data analytics;Py
+C0114,Hassan Khan,Rawalpindi,9,Git;Python;ML;NLP
+C0115,Ayesha Ahmed,Faisalabad,10,communication skills;spreadsheet;machine-learning;Python
+C0116,Ayesha Iqbal,Islamabad,6,git;React;Py;communication skills;sql;natural language processing
+C0117,Bilal Tariq,Karachi,5,python3;ReactJS;docker
+C0118,Ahmed Tariq,Multan,1,natural language processing;javascript;git;Docker;data analytics
+C0119,Bilal Ali,Karachi,5,Excel;MySQL;Docker;Py;data analytics;NLP
+C0120,Maryam Raza,Karachi,2,SQL;python3;docker;machine-learning
+C0121,Fatima Noor,Faisalabad,4,Excel;natural language processing;MySQL;fastapi;ML;JS
+C0122,Usman Aslam,Faisalabad,6,Excel;Py;docker;fastapi
+C0123,Hassan Ahmed,Multan,8,fastapi;data analytics;Docker
+C0124,Usman Ahmed,Karachi,7,Communication;JS;SQL;ReactJS;Git
+C0125,Ali Iqbal,Lahore,10,Docker;MySQL;comms;fastapi;machine-learning
+C0126,Ali Ahmed,Lahore,4,docker;NLP;python3;React
+C0127,Bilal Ahmed,Lahore,3,ReactJS;Py;machine-learning;Data Analysis;NLP;javascript
+C0128,Ahmed Shah,Rawalpindi,0,Git;spreadsheet;python3;JavaScript;Docker;sql;natural language processing
+C0129,Ali Raza,Islamabad,4,Git;EDA;MySQL
+C0130,Sara Tariq,Multan,5,communication skills;Git;natural language processing;react.js
+C0131,Zainab Ali,Karachi,1,comms;fastapi;spreadsheet;sql;Py;natural language processing
+C0132,Bilal Khan,Multan,3,git;comms;sql;fastapi;data analytics
+C0133,Ayesha Ali,Rawalpindi,7,natural language processing;FastAPI;EDA;JS;python3
+C0134,Sara Ahmed,Islamabad,10,fastapi;ML;python3;JavaScript;docker
+C0135,Maryam Raza,Islamabad,10,data analytics;react.js;javascript
+C0136,Ahmed Khan,Karachi,9,comms;Docker;EDA;Excel;GitHub;ReactJS
+C0137,Ayesha Iqbal,Rawalpindi,1,Docker;NLP;Git;javascript;Python;ML;MySQL
+C0138,Usman Aslam,Lahore,4,SQL;Machine Learning;Excel;FastAPI;ReactJS
+C0139,Ahmed Noor,Lahore,10,ReactJS;Git;EDA;NLP;fastapi
+C0140,Hassan Malik,Lahore,3,spreadsheet;machine-learning;comms;git
+C0141,Hassan Ali,Faisalabad,1,fastapi;JS;machine-learning
+C0142,Sara Ali,Islamabad,10,ML;SQL;NLP
+C0143,Ahmed Raza,Faisalabad,0,NLP;Docker;fastapi
+C0144,Fatima Iqbal,Faisalabad,4,fastapi;Excel;natural language processing
+C0145,Maryam Aslam,Lahore,8,Py;MySQL;docker;react.js
+C0146,Ali Khan,Lahore,0,fastapi;react.js;MS Excel;JS;Communication;Py;git
+C0147,Bilal Noor,Lahore,0,Machine Learning;JS;MySQL;Python
+C0148,Ayesha Iqbal,Multan,5,Docker;git;NLP;python3;data analytics;SQL
+C0149,Ahmed Ahmed,Lahore,4,Py;JS;Excel;Docker;git;fastapi
+C0150,Zainab Shah,Rawalpindi,0,JavaScript;NLP;machine-learning
+C0151,Ayesha Khan,Lahore,4,Python;ReactJS;Machine Learning;fastapi;communication skills;JS
+C0152,Usman Iqbal,Lahore,6,python3;natural language processing;Excel
+C0153,Usman Aslam,Rawalpindi,8,Python;ReactJS;sql;data analytics;docker
+C0154,Ahmed Malik,Faisalabad,8,natural language processing;comms;react.js;python3;Docker;GitHub
+C0155,Hassan Ali,Islamabad,9,docker;javascript;Py;fastapi;git
+C0156,Ali Iqbal,Islamabad,10,javascript;Py;FastAPI
+C0157,Maryam Noor,Islamabad,10,Py;spreadsheet;comms;Machine Learning;Docker;FastAPI;GitHub
+C0158,Sara Malik,Lahore,7,javascript;docker;MySQL;spreadsheet;Python
+C0159,Ahmed Aslam,Karachi,8,React;ML;natural language processing;javascript;git
+C0160,Bilal Tariq,Rawalpindi,3,fastapi;natural language processing;MySQL;Excel
+C0161,Zainab Iqbal,Rawalpindi,5,SQL;fastapi;React;data analytics;javascript;Excel;docker
+C0162,Zainab Shah,Multan,7,spreadsheet;natural language processing;FastAPI;React
+C0163,Maryam Tariq,Karachi,3,react.js;NLP;Excel
+C0164,Sara Raza,Islamabad,7,react.js;Docker;comms
+C0165,Zainab Noor,Multan,3,GitHub;FastAPI;Communication;data analytics;Excel
+C0166,Ali Raza,Rawalpindi,2,comms;sql;fastapi;Data Analysis;GitHub
+C0167,Zainab Shah,Karachi,1,docker;ML;FastAPI;SQL;communication skills
+C0168,Usman Raza,Faisalabad,5,JavaScript;React;data analytics
+C0169,Ayesha Malik,Lahore,4,spreadsheet;machine-learning;FastAPI;git;Py;ReactJS
+C0170,Fatima Khan,Multan,1,FastAPI;docker;JS;NLP;SQL;Git
+C0171,Zainab Ali,Rawalpindi,9,JavaScript;NLP;machine-learning;ReactJS;spreadsheet
+C0172,Ayesha Ahmed,Faisalabad,1,NLP;SQL;MS Excel
+C0173,Hassan Noor,Lahore,10,MySQL;python3;Machine Learning;data analytics
+C0174,Ahmed Aslam,Rawalpindi,7,Communication;NLP;machine-learning;FastAPI;SQL;MS Excel;docker
+C0175,Sara Aslam,Lahore,1,communication skills;fastapi;JS;docker;natural language processing;python3
+C0176,Usman Ahmed,Multan,10,Docker;react.js;Git;Data Analysis;SQL;fastapi;MS Excel
+C0177,Hassan Raza,Faisalabad,6,MS Excel;Machine Learning;GitHub;Docker
+C0178,Ali Raza,Faisalabad,0,MS Excel;EDA;react.js;communication skills
+C0179,Ali Malik,Multan,0,machine-learning;MS Excel;NLP;react.js;communication skills;data analytics
+C0180,Maryam Tariq,Multan,5,fastapi;docker;natural language processing;Excel
+C0181,Hassan Tariq,Multan,2,natural language processing;machine-learning;comms;git;JavaScript;ReactJS
+C0182,Usman Ali,Faisalabad,7,Excel;fastapi;docker;machine-learning
+C0183,Hassan Ali,Rawalpindi,3,Excel;GitHub;EDA;Machine Learning;React
+C0184,Bilal Raza,Multan,9,comms;data analytics;Excel;NLP;Python;machine-learning;React
+C0185,Zainab Malik,Multan,9,JS;MS Excel;natural language processing;GitHub
+C0186,Ayesha Shah,Islamabad,5,ML;sql;Data Analysis;react.js;Git;Py;Docker
+C0187,Ali Shah,Faisalabad,9,sql;javascript;FastAPI;docker;spreadsheet;natural language processing;data analytics
+C0188,Zainab Noor,Rawalpindi,2,Docker;MySQL;NLP;Machine Learning;react.js
+C0189,Ali Khan,Rawalpindi,2,EDA;docker;comms;Excel
+C0190,Maryam Tariq,Rawalpindi,10,Communication;MySQL;natural language processing;Py;JS;React
+C0191,Hassan Raza,Karachi,1,NLP;docker;MS Excel
+C0192,Bilal Raza,Lahore,5,Machine Learning;Py;spreadsheet;React;FastAPI;git
+C0193,Usman Raza,Faisalabad,7,React;comms;docker
+C0194,Ayesha Tariq,Lahore,8,MS Excel;sql;Python
+C0195,Sara Shah,Faisalabad,9,Docker;GitHub;Communication
+C0196,Usman Ahmed,Islamabad,2,Excel;Py;javascript;NLP;GitHub;MySQL;ML
+C0197,Ali Ahmed,Rawalpindi,3,GitHub;python3;ReactJS
+C0198,Ali Shah,Rawalpindi,7,Git;natural language processing;JavaScript;Py
+C0199,Bilal Malik,Multan,1,FastAPI;docker;JS
+C0200,Ayesha Ahmed,Lahore,0,Machine Learning;Git;fastapi;data analytics;docker
+C0201,Sara Khan,Lahore,5,data analytics;python3;React;GitHub;javascript;Communication;Docker
+C0202,Usman Ali,Karachi,4,fastapi;ML;docker;data analytics;python3
+C0203,Sara Iqbal,Islamabad,3,python3;SQL;MS Excel;ML;EDA;natural language processing
+C0204,Ayesha Noor,Islamabad,6,docker;fastapi;git;spreadsheet;machine-learning;MySQL;data analytics
+C0205,Maryam Malik,Islamabad,6,javascript;GitHub;Data Analysis;spreadsheet;docker
+C0206,Fatima Noor,Islamabad,1,react.js;Machine Learning;docker;fastapi;Excel;python3
+C0207,Maryam Noor,Faisalabad,6,NLP;JavaScript;SQL;communication skills;GitHub;ML;FastAPI
+C0208,Maryam Khan,Faisalabad,10,Git;javascript;EDA;communication skills;Py;Docker
+C0209,Zainab Iqbal,Rawalpindi,7,sql;natural language processing;Docker;Git;communication skills;Excel;ML
+C0210,Bilal Iqbal,Rawalpindi,3,ML;git;SQL;data analytics;Python;react.js;JavaScript
+C0211,Ali Iqbal,Multan,1,MySQL;Excel;natural language processing;docker
+C0212,Zainab Malik,Rawalpindi,10,Docker;react.js;javascript;Python
+C0213,Zainab Tariq,Rawalpindi,6,sql;spreadsheet;React
+C0214,Maryam Ahmed,Faisalabad,2,GitHub;MS Excel;machine-learning;EDA;fastapi
+C0215,Maryam Raza,Faisalabad,6,EDA;git;react.js;machine-learning;Docker;javascript;Python
+C0216,Ayesha Ahmed,Karachi,4,docker;git;MySQL
+C0217,Ahmed Tariq,Rawalpindi,6,machine-learning;React;natural language processing;docker
+C0218,Ahmed Ali,Islamabad,7,communication skills;GitHub;MySQL;ML;docker;EDA;MS Excel
+C0219,Usman Noor,Rawalpindi,2,python3;Communication;MS Excel
+C0220,Fatima Aslam,Islamabad,2,Python;ML;natural language processing;MySQL;Data Analysis;fastapi
+C0221,Hassan Malik,Rawalpindi,1,fastapi;Communication;ML;SQL
+C0222,Fatima Malik,Multan,9,SQL;Python;JavaScript;docker;natural language processing
+C0223,Maryam Aslam,Karachi,5,FastAPI;python3;SQL;natural language processing;EDA
+C0224,Ahmed Ali,Karachi,2,spreadsheet;react.js;JS;machine-learning;docker
+C0225,Usman Noor,Lahore,10,javascript;natural language processing;fastapi
+C0226,Zainab Iqbal,Faisalabad,0,SQL;machine-learning;git
+C0227,Fatima Raza,Karachi,7,GitHub;fastapi;sql;NLP;Docker
+C0228,Sara Noor,Lahore,1,Machine Learning;MySQL;Communication;javascript
+C0229,Bilal Ali,Islamabad,1,fastapi;EDA;git;Docker;comms
+C0230,Sara Ahmed,Lahore,3,Data Analysis;docker;Python;MS Excel;machine-learning;Communication
+C0231,Zainab Ahmed,Karachi,6,sql;data analytics;ReactJS
+C0232,Ahmed Raza,Karachi,10,EDA;NLP;python3;comms
+C0233,Fatima Ali,Rawalpindi,9,spreadsheet;data analytics;ReactJS;docker;python3;FastAPI
+C0234,Fatima Shah,Multan,1,NLP;Py;ReactJS;FastAPI
+C0235,Hassan Tariq,Faisalabad,3,FastAPI;React;comms;spreadsheet;machine-learning;NLP
+C0236,Hassan Khan,Islamabad,5,javascript;Py;SQL;git
+C0237,Sara Khan,Faisalabad,1,FastAPI;MS Excel;communication skills
+C0238,Bilal Aslam,Rawalpindi,6,Data Analysis;ReactJS;NLP;Py;Docker;Machine Learning
+C0239,Hassan Iqbal,Rawalpindi,9,FastAPI;JavaScript;Excel
+C0240,Usman Ahmed,Rawalpindi,9,communication skills;FastAPI;Docker;data analytics;sql;GitHub;natural language processing
+C0241,Ahmed Iqbal,Karachi,4,comms;GitHub;JavaScript
+C0242,Bilal Tariq,Multan,1,machine-learning;NLP;git;Communication;sql;JavaScript
+C0243,Maryam Ahmed,Karachi,8,Communication;sql;MS Excel
+C0244,Usman Ali,Karachi,0,MySQL;ReactJS;JS;Excel;GitHub;data analytics;NLP
+C0245,Hassan Khan,Karachi,3,comms;JavaScript;EDA;ML;FastAPI;ReactJS;Docker
+C0246,Bilal Tariq,Islamabad,9,Machine Learning;GitHub;Py;SQL
+C0247,Ahmed Khan,Rawalpindi,0,NLP;GitHub;comms;react.js
+C0248,Bilal Ahmed,Karachi,8,javascript;ML;Communication;Docker
+C0249,Fatima Aslam,Rawalpindi,5,sql;Data Analysis;Py;react.js;Docker;git
+C0250,Ahmed Malik,Islamabad,4,JavaScript;Git;React;Machine Learning;FastAPI
+C0251,Ahmed Ahmed,Karachi,7,Git;JS;data analytics;natural language processing;sql;React
+C0252,Sara Ali,Multan,4,comms;MS Excel;GitHub;Docker;EDA;python3;ML
+C0253,Ahmed Khan,Rawalpindi,7,SQL;NLP;Excel;Data Analysis;Machine Learning;Communication;ReactJS
+C0254,Ayesha Ahmed,Faisalabad,9,Data Analysis;Communication;sql;Excel;Machine Learning
+C0255,Zainab Khan,Karachi,9,sql;JavaScript;ML;Communication;React;git
+C0256,Bilal Noor,Karachi,0,python3;SQL;Excel;fastapi;ML;React;natural language processing
+C0257,Fatima Aslam,Karachi,10,communication skills;JS;git;ML;NLP;Docker;fastapi
+C0258,Maryam Malik,Lahore,4,machine-learning;NLP;Git
+C0259,Sara Malik,Multan,3,NLP;Communication;Excel;javascript;git
+C0260,Ayesha Tariq,Lahore,5,Python;docker;SQL;Excel;Machine Learning;FastAPI;react.js
+C0261,Fatima Khan,Faisalabad,7,Git;python3;spreadsheet
+C0262,Ahmed Iqbal,Lahore,0,python3;Docker;data analytics;natural language processing
+C0263,Maryam Ahmed,Islamabad,4,Docker;MySQL;javascript;machine-learning;GitHub
+C0264,Ayesha Malik,Multan,9,JavaScript;FastAPI;react.js;docker
+C0265,Maryam Khan,Karachi,9,Python;MS Excel;MySQL;Data Analysis;Machine Learning
+C0266,Ayesha Iqbal,Karachi,10,sql;React;git
+C0267,Fatima Malik,Multan,1,fastapi;EDA;comms;Python;JS
+C0268,Zainab Raza,Islamabad,8,Data Analysis;Machine Learning;python3;Excel;docker;natural language processing
+C0269,Sara Ahmed,Islamabad,2,docker;EDA;NLP;ReactJS;GitHub;FastAPI
+C0270,Maryam Raza,Karachi,0,git;spreadsheet;react.js
+C0271,Hassan Shah,Multan,4,Excel;Data Analysis;comms;JavaScript;ML
+C0272,Sara Shah,Multan,10,ML;Excel;data analytics;Communication;ReactJS;python3;git
+C0273,Zainab Shah,Lahore,10,JavaScript;docker;git;sql;python3;Data Analysis;MS Excel
+C0274,Maryam Khan,Karachi,10,EDA;ReactJS;GitHub
+C0275,Fatima Aslam,Lahore,6,JS;NLP;machine-learning;spreadsheet;Py;Docker;Communication
+C0276,Zainab Ali,Karachi,3,docker;Communication;javascript;Data Analysis
+C0277,Maryam Shah,Islamabad,1,javascript;natural language processing;sql
+C0278,Hassan Noor,Lahore,9,NLP;JavaScript;EDA;React;docker;Py;fastapi
+C0279,Usman Shah,Rawalpindi,10,python3;SQL;machine-learning;communication skills;docker;React
+C0280,Usman Iqbal,Multan,3,sql;Machine Learning;fastapi
+C0281,Bilal Shah,Islamabad,7,spreadsheet;docker;fastapi
+C0282,Bilal Raza,Faisalabad,10,MS Excel;machine-learning;sql
+C0283,Hassan Iqbal,Lahore,8,Data Analysis;FastAPI;NLP;JavaScript
+C0284,Fatima Khan,Karachi,0,comms;GitHub;MS Excel;FastAPI;react.js;JavaScript
+C0285,Fatima Iqbal,Rawalpindi,9,Docker;ML;Py;NLP;git;SQL
+C0286,Usman Khan,Karachi,9,MS Excel;react.js;sql;Py
+C0287,Ali Khan,Rawalpindi,2,Py;comms;spreadsheet;fastapi
+C0288,Usman Raza,Islamabad,7,spreadsheet;Machine Learning;FastAPI;natural language processing;javascript
+C0289,Maryam Tariq,Islamabad,4,ML;EDA;git
+C0290,Bilal Shah,Multan,10,spreadsheet;docker;natural language processing;MySQL;Communication
+C0291,Ali Noor,Islamabad,4,javascript;SQL;communication skills;spreadsheet;GitHub;ML
+C0292,Ayesha Aslam,Islamabad,2,Docker;fastapi;EDA;Machine Learning;SQL;git;NLP
+C0293,Bilal Raza,Islamabad,5,Python;FastAPI;ML;Data Analysis;MySQL
+C0294,Sara Raza,Faisalabad,4,communication skills;docker;React;MS Excel;GitHub;NLP
+C0295,Sara Noor,Islamabad,10,git;ReactJS;Communication;Python
+C0296,Maryam Ali,Rawalpindi,1,python3;JS;ReactJS;SQL
+C0297,Ali Aslam,Karachi,5,Git;NLP;spreadsheet
+C0298,Fatima Malik,Multan,5,Docker;Data Analysis;JavaScript;natural language processing;fastapi
+C0299,Zainab Aslam,Faisalabad,8,JS;React;Docker;git;Machine Learning
+C0300,Fatima Malik,Multan,2,SQL;Communication;python3;NLP
