@@ -1,9 +1,10 @@
+import hashlib
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from matcher.data_gen import generate
+from matcher.data_gen import generate, main
 
 
 def test_counts():
@@ -38,3 +39,21 @@ def test_messy_aliases_present():
     all_skills = ";".join(c["skills"] for c in data["candidates"])
     # At least one alias spelling should appear, not only canonical names.
     assert any(alias in all_skills for alias in ["ML", "JS", "Py", "MySQL", "ReactJS"])
+
+
+def _sha256(path):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def test_csvs_byte_identical_across_runs(tmp_path):
+    # Reproducibility proof: two seeded generations must produce
+    # byte-identical CSVs, proven by SHA-256, not just equal row counts.
+    first = tmp_path / "first"
+    second = tmp_path / "second"
+    main(str(first), seed=42)
+    main(str(second), seed=42)
+    committed = Path(__file__).resolve().parents[1] / "data"
+    for name in ["candidates.csv", "jobs.csv", "outcomes.csv"]:
+        assert _sha256(first / name) == _sha256(second / name)
+        # And identical to the CSVs committed in the repo.
+        assert _sha256(first / name) == _sha256(committed / name)
